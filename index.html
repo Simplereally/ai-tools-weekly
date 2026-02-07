@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Weekly — Your Curated Digest of the Best AI Tools</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        :root {
+            --pico-font-size: 18px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 0 2rem;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero .tagline {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .signup-form {
+            max-width: 500px;
+            margin: 0 auto 3rem;
+        }
+        
+        .signup-form form {
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .signup-form input[type="email"] {
+            flex: 1;
+        }
+        
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        
+        .benefit {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .sample-section {
+            background: var(--pico-card-background-color);
+            border-radius: var(--pico-border-radius);
+            padding: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .sample-section h2 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .sample-tools {
+            display: grid;
+            gap: 1rem;
+        }
+        
+        .tool-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+            background: var(--pico-background-color);
+            border-radius: var(--pico-border-radius);
+            align-items: flex-start;
+        }
+        
+        .tool-rank {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--pico-primary);
+            min-width: 2rem;
+        }
+        
+        .tool-info h4 {
+            margin: 0 0 0.25rem;
+        }
+        
+        .tool-info p {
+            margin: 0;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        .frequency {
+            text-align: center;
+            opacity: 0.8;
+            margin: 2rem 0;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            opacity: 0.7;
+        }
+        
+        .cta-bottom {
+            text-align: center;
+            padding: 3rem 0;
+            border-top: 1px solid var(--pico-muted-border-color);
+        }
+        
+        @media (max-width: 600px) {
+            .signup-form form {
+                flex-direction: column;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <h1>🤖 AI Tools Weekly</h1>
+            <p class="tagline">The best AI tools, curated for humans who ship.</p>
+            <p>Every Saturday, get 5-10 handpicked AI tools that will actually save you time.</p>
+        </section>
+        
+        <section class="signup-form">
+            <!-- Buttondown signup form -->
+            <form
+                action="https://buttondown.com/api/emails/embed-subscribe/ai-tools-weekly"
+                method="post"
+                target="popupwindow"
+                onsubmit="window.open('https://buttondown.com/ai-tools-weekly', 'popupwindow')"
+            >
+                <input type="email" name="email" placeholder="you@example.com" required>
+                <button type="submit">Subscribe Free</button>
+            </form>
+            <p class="frequency">📬 Weekly • Free forever • No spam, ever</p>
+        </section>
+        
+        <section class="benefits">
+            <article class="benefit">
+                <div class="benefit-icon">🎯</div>
+                <h3>Curated, Not Aggregated</h3>
+                <p>We test every tool before featuring it. No sponsored picks, no filler.</p>
+            </article>
+            <article class="benefit">
+                <div class="benefit-icon">⚡</div>
+                <h3>5-Minute Read</h3>
+                <p>Concise reviews with clear use cases. Know if it's for you in seconds.</p>
+            </article>
+            <article class="benefit">
+                <div class="benefit-icon">💎</div>
+                <h3>Hidden Gems</h3>
+                <p>We dig past the hype to find tools you won't see on Product Hunt.</p>
+            </article>
+        </section>
+        
+        <section class="sample-section">
+            <h2>📋 Sample from a Recent Issue</h2>
+            <div class="sample-tools">
+                <div class="tool-item">
+                    <span class="tool-rank">#1</span>
+                    <div class="tool-info">
+                        <h4>Cursor Composer</h4>
+                        <p>AI-first code editor that understands your entire codebase. Multi-file edits feel like magic.</p>
+                    </div>
+                </div>
+                <div class="tool-item">
+                    <span class="tool-rank">#2</span>
+                    <div class="tool-info">
+                        <h4>Granola</h4>
+                        <p>Meeting notes that actually work. Records locally, transcribes, and creates perfect summaries.</p>
+                    </div>
+                </div>
+                <div class="tool-item">
+                    <span class="tool-rank">#3</span>
+                    <div class="tool-info">
+                        <h4>NotebookLM</h4>
+                        <p>Google's research assistant. Upload docs, get an AI that knows your sources inside out.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="cta-bottom">
+            <h2>Ready to level up your toolkit?</h2>
+            <p>Join 1,000+ builders who get smarter every Saturday.</p>
+            <form
+                action="https://buttondown.com/api/emails/embed-subscribe/ai-tools-weekly"
+                method="post"
+                target="popupwindow"
+                onsubmit="window.open('https://buttondown.com/ai-tools-weekly', 'popupwindow')"
+                style="max-width: 400px; margin: 1.5rem auto; display: flex; gap: 0.5rem;"
+            >
+                <input type="email" name="email" placeholder="you@example.com" required style="flex: 1;">
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer class="container">
+        <p>Made with 🧠 by humans who love AI tools • <a href="mailto:hello@example.com">Contact</a></p>
+    </footer>
+</body>
+</html>
